@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 238.2"><defs><style>.b {
+        fill: #fff3e9;
+      }
+
+      .c {
+        fill: #ffd3ae;
+      }
+
+      .d {
+        fill: #ffdec3;
+      }</style></defs><rect class="b" y="-606.2" width="1280" height="845.6"/><g><path class="c" d="M132.8,20.3c-2.6-4.5-9-4.5-11.6,0l-61,105.6L-.7,231.5c-2.6,4.5.6,10,5.8,10h243.8c5.2,0,8.4-5.6,5.8-10l-61-105.6-61-105.6h.1Z"/><path class="d" d="M244.9,143.6c-1.1-2-4-2-5.1,0l-27,46.8-27,46.8c-1.1,2,.3,4.4,2.6,4.4h108c2.3,0,3.7-2.5,2.6-4.4l-27-46.8-27-46.8h-.1Z"/></g></svg>

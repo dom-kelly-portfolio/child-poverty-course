@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 443.95"><defs><style>.cls-1 {
+        fill: #ffddc1;
+      }
+
+      .cls-2 {
+        fill: #ffd3ae;
+      }
+
+      .cls-3 {
+        fill: #ffe1c7;
+      }</style></defs><rect class="cls-2" y="-2.99" width="1280" height="446.94"/><g><path class="cls-1" d="M0,297.67h147.02c0-80.61-65.35-145.96-145.96-145.96H0s0,145.96,0,145.96Z"/><path class="cls-3" d="M148.07,297.99c80.61,0,145.96,65.35,145.96,145.96h-147.01v-145.96h1.06Z"/><path class="cls-1" d="M0,443.95c0-80.61,65.35-145.96,145.96-145.96h1.06v145.96H0Z"/><path class="cls-3" d="M0,145.96h147.02C147.02,65.35,81.67,0,1.06,0H0s0,145.96,0,145.96Z"/></g><circle class="cls-1" cx="228.05" cy="224.38" r="78.62"/></svg>

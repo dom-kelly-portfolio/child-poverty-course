@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 225.65"><defs><style>.cls-1 {
+        fill: #ffdec2;
+      }
+
+      .cls-2 {
+        fill: #9ec9c0;
+      }
+
+      .cls-3 {
+        fill: #ffec9c;
+      }
+
+      .cls-4 {
+        fill: #fffbf7;
+      }
+
+      .cls-5 {
+        fill: #1d816d;
+      }</style></defs><rect class="cls-4" x="0" y=".5" width="1283.45" height="225.15"/><path class="cls-2" d="M226.78,112.82h-113.39C113.39,50.65,163.79.25,225.96.25h.81v112.57Z"/><circle class="cls-1" cx="57.1" cy="56.54" r="56.54"/><path class="cls-5" d="M112.57,113.07C50.4,113.07,0,163.47,0,225.65h113.39v-112.57h-.81Z"/><path class="cls-1" d="M226.78,225.65c0-62.17-50.4-112.57-112.57-112.57h-.82v112.57h113.39Z"/><circle class="cls-3" cx="282.37" cy="169.3" r="56.35"/><path class="cls-1" d="M1168.24,113.89c0,61.72,50.04,111.76,111.76,111.76h0v-112.57h-111.76v.81Z"/></svg>
